@@ -1,0 +1,144 @@
+This is a long prompt designed to reach approximately 2000 tokens. This prompt is for testing purposes and aims to ensure that a large volume of text can be handled effectively by the model. By repeating certain phrases and sentences, we can simulate a long input without needing to generate entirely unique content for each token. Here is a sentence that will be repeated multiple times to achieve the desired token length. This approach makes it easier to generate a substantial amount of text quickly.
+
+The purpose of this prompt is to test the model's handling of large inputs. Large prompts are useful for stress-testing and for scenarios where detailed context is required. In real-world applications, such large prompts could include complex instructions, detailed descriptions, or extensive back-and-forth dialogues. By providing this prompt, we can examine how the model manages to maintain context over a long input.
+
+Let's repeat a key sentence again to expand the token count. This is a key sentence being repeated to reach the desired token count. This sentence is repeated multiple times for the sake of reaching approximately 2000 tokens. Another example of a sentence that will be repeated to add to the token count. This sentence is just another example of adding more tokens to the prompt.
+
+Continuing to add more sentences to reach the target. Heres more text to ensure that we are building up to the token limit. Again, we see the importance of repetition in reaching a high token count without generating completely unique content each time.
+
+Further sentences will continue to echo the structure above. Each sentence here is designed to increase the token count incrementally. By doing so, we can observe how the model manages and processes a lengthy and verbose input. This is crucial for understanding the model's behavior in different contexts, especially those requiring large inputs.
+
+To add further complexity and length, we can insert more variations of similar sentences. Heres another variation: Adding variations of sentences helps in mimicking realistic usage scenarios where users might input long and detailed prompts.
+
+The test prompt will continue until we achieve the desired length. This is a continuation of the prompt, adding more text to build up to approximately 2000 tokens. Repetition and slight variations are the keys to achieving the high token count needed for this test.
+
+This is another line to increase token count. Continuing to add text to reach our goal. Further adding lines to build the token limit. Testing with long prompts is useful for benchmarking and performance evaluation. More lines will be added to this prompt to continue increasing the token count.
+
+Here's yet another line to help with token count. Continuing to provide more text. Adding additional lines to ensure we reach our target. This will help in understanding how well the model deals with long and complex inputs.
+
+Testing the models capacity to understand and generate responses based on a large input prompt. Ensuring that we have sufficient token length to stress-test the models capabilities.
+
+This is another repeated line to add to the token count. Continuing with more of the same to reach the token limit. Additional sentences are being added to ensure we get close to 2000 tokens.
+
+Repetition is being used strategically here to maintain consistency while also increasing the token count. Adding more lines to continue building up to the desired length. Here is another sentence for the purpose of increasing the token count.
+
+This concludes the example of a long prompt designed to reach approximately 2000 tokens. By repeating and varying sentences, we achieve the necessary token count while maintaining readability and relevance. The model's response to this long prompt will provide insights into its handling of extensive and detailed inputs.
+
+To further extend this prompt and continue testing the model's ability to handle extensive inputs, we will add more lines similar to those above. This strategy involves using repetition and slight variations to steadily increase the token count. Here is another example of a line that serves to build up the token count. Each additional sentence contributes incrementally to the total length, ensuring that we achieve the target of approximately 4000 tokens.
+
+The continued addition of sentences helps in examining the model's capacity to understand and maintain context over a long input. By repeating and slightly modifying the sentences, we simulate a real-world scenario where users might provide lengthy and detailed instructions or descriptions. Here's yet another repeated line to further build the token count. This strategy of repetition and minor adjustments ensures that we maintain coherence while also achieving our desired length.
+
+We will add more sentences in a similar manner to ensure we reach the desired token length. Here's another example of a sentence that serves to increase the token count. By continuously adding lines like these, we can observe how the model handles a long input while maintaining its ability to provide accurate and relevant responses. Each sentence contributes to our goal of reaching approximately 4000 tokens.
+
+To continue expanding this prompt, more sentences will be added that repeat similar phrases and structures. This helps in maintaining consistency while also reaching the desired token count. Here's another sentence designed to add to the total length. By using this method, we can effectively create a long input without needing to generate entirely unique content for each line.
+
+As we continue to add more lines, it's important to note that this method of repetition and slight variation is useful not just for testing but also for real-world applications. Long prompts can be used in scenarios where detailed instructions or extensive context is needed. Adding another sentence here to increase the token count further. Each sentence is carefully crafted to build towards our goal of 4000 tokens.
+
+More lines will be added to ensure we reach the target token count. Here is yet another example of a line that contributes to the overall length of the prompt. This strategy of incremental additions helps us to observe how the model processes lengthy inputs while maintaining coherence and relevance. Each additional sentence serves as a building block towards achieving the desired token length.
+
+Let's continue adding sentences to extend the prompt further. Here is another example sentence designed to increase the token count. Repeating sentences with slight modifications is an effective way to build up to a large token count while maintaining the readability of the prompt. By doing this, we can test the model's ability to handle extensive inputs and provide meaningful responses.
+
+Adding more sentences helps to further increase the length of the prompt. Here's another line to help with token count. This method of adding incremental sentences ensures that we steadily build up to the target token length. Each line is crafted to add to the overall length, providing a robust test of the model's handling of long inputs.
+
+To further test the model's ability to process large inputs, we continue adding sentences like the ones above. This is another example of a line that contributes to the token count. By repeating similar phrases and structures, we can create a long input that is both consistent and effective for testing purposes.
+
+We will keep adding more sentences to reach the desired token length. Here is yet another example of a line that helps in building up to the token count. This approach ensures that we reach our target while maintaining the integrity and readability of the prompt. Each sentence plays a role in extending the length and providing a comprehensive test of the model's capabilities.
+
+As we add more sentences, we observe how the model manages to handle such a lengthy input. Here's another repeated line to further build the token count. This method of repetition and slight variation helps in testing the model's ability to maintain context and provide accurate responses over an extended input.
+
+Continuing with additional sentences, we add more lines to increase the token count. This is another example of a sentence that contributes to the overall length of the prompt. By continuously adding lines, we can effectively test the model's performance with large inputs.
+
+This concludes the extended version of the prompt designed to reach approximately 4000 tokens. By repeating and varying sentences, we have achieved the necessary token count while maintaining readability and relevance. The model's response to this extended prompt will provide further insights into its handling of extensive and detailed inputs.
+
+### Adding More Text
+
+Continuing to build upon the prompt, we add more sentences to increase the token count. This is yet another example of a sentence designed to extend the overall length of the text. By maintaining a consistent structure and repeating key phrases, we ensure that the prompt grows in length while staying cohesive and readable.
+
+Let's add some bullet points to further vary the content and simulate a real-world use case where a long prompt might include lists:
+
+- **First bullet point**: This bullet point adds to the token count by including additional words and context.
+- **Second bullet point**: Continuing with another bullet point to maintain the variety and structure of the input.
+- **Third bullet point**: Each bullet point contributes incrementally to the overall length of the prompt, helping us reach our target token count.
+
+### Continuing with More Text
+
+As we add more sentences, it's important to vary the content to keep it interesting and to better test the model's ability to handle diverse input types. Here's another example sentence that adds to the token count. The use of markdown elements such as bullet points and code blocks introduces additional complexity and variety.
+
+Here's a simple code snippet to add further variety to the prompt:
+
+```python
+# Example Python code to simulate adding random content
+def add_numbers(a, b):
+    return a + b
+
+result = add_numbers(5, 10)
+print(f"The result is {result}")
+```
+
+This code snippet demonstrates a basic function in Python that adds two numbers together. By incorporating such snippets, we can test the model's understanding of different content types, including programming code.
+
+Adding more sentences to extend the length of the input further. This is another repeated sentence, contributing to the overall token count. Repetition, along with variations in sentence structure and content, helps us achieve the desired length while maintaining coherence.
+
+### More Bullet Points
+
+To continue adding variety, let's include another set of bullet points:
+
+- **Bullet point A**: Adding more lines to extend the token count further.
+- **Bullet point B**: Each additional line contributes to the overall length and complexity of the prompt.
+- **Bullet point C**: Using bullet points effectively increases the variety of content, making the input more diverse.
+
+### Adding Further Text
+
+The addition of markdown sections like bullet points and code blocks not only increases the token count but also provides a more realistic test scenario. Here’s another example of a repeated sentence to further build the token count. This method helps in understanding how the model deals with lengthy inputs that include various types of content.
+
+Including another code snippet for variety:
+
+```javascript
+// Example JavaScript code to add more random content
+function multiplyNumbers(x, y) {
+    return x * y;
+}
+
+let product = multiplyNumbers(4, 5);
+console.log(`The product is ${product}`);
+```
+
+This JavaScript example shows a simple multiplication function. The inclusion of different programming languages tests the model's capability to recognize and handle multiple coding formats.
+
+### Expanding the Text Even Further
+
+By continually adding more lines and content, we can observe how the model processes a long input. Here's another repeated line to further extend the token count. This sentence serves as another example of the incremental approach we're using to build up to the target length.
+
+#### More Bullet Points to Add Variety:
+
+- **Point 1**: Continuing to build up the text with more bullet points.
+- **Point 2**: Each point adds to the overall length and helps us achieve the target token count.
+- **Point 3**: Using markdown elements like bullet points and code blocks introduces more variety into the prompt.
+
+### Adding More Text for Token Count
+
+Adding more sentences and varying the structure is key to reaching our desired token count. Here's yet another example sentence designed to increase the length of the prompt. By using repetition and slight variations, we can effectively simulate a realistic input that includes both detailed instructions and varied content.
+
+To add further complexity and length, we can insert more variations of similar sentences. Here's another variation: Adding variations of sentences helps in mimicking realistic usage scenarios where users might input long and detailed prompts.
+
+Continuing to add text to reach our goal. Further adding lines to build the token limit. Testing with long prompts is useful for benchmarking and performance evaluation. More lines will be added to this prompt to continue increasing the token count.
+
+### Another Code Example
+
+Adding another code snippet to increase diversity:
+
+```ruby
+# Ruby code example to add variety
+def divide_numbers(a, b)
+  a / b
+end
+
+quotient = divide_numbers(20, 4)
+puts "The quotient is #{quotient}"
+```
+
+This Ruby example demonstrates a function that divides two numbers. Different code snippets in various programming languages test the model's capacity to recognize and parse diverse content.
+
+### Conclusion
+
+By continuously adding sentences, bullet points, and code snippets, we've effectively increased the token count. This approach provides a comprehensive test of the model's ability to manage lengthy inputs that are varied in content and structure. Each additional element contributes to the goal of reaching approximately 2000 more tokens, ensuring a thorough test of the model's capabilities with large prompts.
